@@ -1,6 +1,6 @@
 """Workout and set logging, history and streak. Owner: Judith Ilunga."""
 
-from _future_ import annotations
+from __future__ import annotations
 
 import sqlite3
 import uuid
